@@ -1,38 +1,40 @@
 // ==UserScript==
 // @name         YouTube Subscriptions Watch Later Button
-// @namespace    https://github.com/user/youtube-subscriptions-watch-later
+// @namespace    https://github.com/CharlesMagnuson/YouTube-Subscriptions-Watch-Later-Button
 // @version      0.5
 // @description  Adds a Watch Later button to videos on the YouTube subscriptions feed
-// @author       You
+// @author       CharlesMagnuson
 // @match        https://www.youtube.com/*
 // @grant        none
 // @run-at       document-idle
+// @updateURL    https://raw.githubusercontent.com/CharlesMagnuson/YouTube-Subscriptions-Watch-Later-Button/main/youtube-subscriptions-watch-later.user.js
+// @downloadURL  https://raw.githubusercontent.com/CharlesMagnuson/YouTube-Subscriptions-Watch-Later-Button/main/youtube-subscriptions-watch-later.user.js
 // ==/UserScript==
 
 /*
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║                    YOUTUBE SUBSCRIPTIONS WATCH LATER                          ║
-║                              Version 0.5                                       ║
+║                    YOUTUBE SUBSCRIPTIONS WATCH LATER                         ║
+║                              Version 0.5                                     ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
-║  PURPOSE:                                                                      ║
-║  Adds a "Watch Later" button overlay to video thumbnails on the YouTube        ║
-║  subscriptions feed (/feed/subscriptions). This replicates the functionality   ║
-║  that exists on channel pages but is mysteriously absent from the sub feed.    ║
-║                                                                                 ║
-║  HOW IT WORKS:                                                                  ║
-║  1. Monitors for video elements appearing on the subscriptions feed            ║
-║  2. Injects a Watch Later button on each thumbnail (top-left corner)           ║
-║  3. Uses YouTube's internal API to add/remove videos from Watch Later          ║
-║  4. Authenticates using your existing YouTube session (SAPISIDHASH)            ║
-║                                                                                 ║
-║  BUTTON STATES:                                                                 ║
-║  - Clock icon (hollow): Video is NOT in Watch Later                            ║
-║  - Checkmark icon (green bg): Video IS in Watch Later                          ║
-║                                                                                 ║
-║  SECURITY NOTES:                                                                ║
-║  - Only runs on youtube.com (verified by @match directive)                     ║
-║  - Uses your existing authenticated session - no credentials stored            ║
-║  - All API calls go to official YouTube endpoints                              ║
+║  PURPOSE:                                                                    ║
+║  Adds a "Watch Later" button overlay to video thumbnails on the YouTube      ║
+║  subscriptions feed (/feed/subscriptions). This replicates the functionality ║
+║  that exists on channel pages but is mysteriously absent from the sub feed.  ║
+║                                                                              ║
+║  HOW IT WORKS:                                                               ║
+║  1. Monitors for video elements appearing on the subscriptions feed          ║
+║  2. Injects a Watch Later button on each thumbnail (top-left corner)         ║
+║  3. Uses YouTube's internal API to add/remove videos from Watch Later        ║
+║  4. Authenticates using your existing YouTube session (SAPISIDHASH)          ║
+║                                                                              ║
+║  BUTTON STATES:                                                              ║
+║  - Clock icon (hollow): Video is NOT in Watch Later                          ║
+║  - Checkmark icon (green bg): Video IS in Watch Later                        ║
+║                                                                              ║
+║  SECURITY NOTES:                                                             ║
+║  - Only runs on youtube.com (verified by @match directive)                   ║
+║  - Uses your existing authenticated session - no credentials stored          ║
+║  - All API calls go to official YouTube endpoints                            ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 */
 
