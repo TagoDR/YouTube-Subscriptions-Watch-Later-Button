@@ -24,3 +24,5 @@ SECURITY NOTES:
 - Uses your existing authenticated session - no credentials stored
 - All API calls go to official YouTube endpoints
 
+
+![dsfsadf](https://github.com/CharlesMagnuson/YouTube-Subscriptions-Watch-Later-Button/blob/main/CleanShot%202025-12-08%20at%2000.06.03%402x.png)
