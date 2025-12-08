@@ -17,8 +17,9 @@ Adds a "Watch Later" button overlay to video thumbnails on the YouTube subscript
 ![dsfsadf](https://github.com/CharlesMagnuson/YouTube-Subscriptions-Watch-Later-Button/blob/main/CleanShot%202025-12-08%20at%2000.06.03%402x.png)
 
 ## HOW TO USE:
-1. Install Tampermonkey
-2. Navigate to [the script](https://raw.githubusercontent.com/CharlesMagnuson/YouTube-Subscriptions-Watch-Later-Button/main/youtube-subscriptions-watch-later.user.js) and use the Install option.
+1. Install [Tampermonkey](https://www.tampermonkey.net/)
+2. Navigate to [the script](https://raw.githubusercontent.com/CharlesMagnuson/YouTube-Subscriptions-Watch-Later-Button/main/youtube-subscriptions-watch-later.user.js) and use the Install option to add the script to Tampermonkey.
+3. Load your [Subscriptions feed](https://www.youtube.com/feed/subscriptions).
 
 ## SECURITY NOTES:
 - Only runs on youtube.com (verified by @match directive)
