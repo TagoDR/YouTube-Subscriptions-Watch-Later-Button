@@ -14,7 +14,7 @@
 /*
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║                    YOUTUBE SUBSCRIPTIONS WATCH LATER                         ║
-║                              Version 0.5                                     ║
+║                              Version 1.0                                     ║
 ╠══════════════════════════════════════════════════════════════════════════════╣
 ║  PURPOSE:                                                                    ║
 ║  Adds a "Watch Later" button overlay to video thumbnails on the YouTube      ║
