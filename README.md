@@ -1,5 +1,5 @@
 # YOUTUBE SUBSCRIPTIONS WATCH LATER BUTTON 
-> Version 0.5
+> Version 1.0
 
 ## PURPOSE:
 Adds a "Watch Later" button overlay to video thumbnails on the YouTube subscriptions feed (/feed/subscriptions). This replicates the functionality that exists on channel pages but is mysteriously absent from the sub feed.
