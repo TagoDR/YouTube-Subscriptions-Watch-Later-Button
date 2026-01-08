@@ -18,8 +18,9 @@
 ╠══════════════════════════════════════════════════════════════════════════════╣
 ║  PURPOSE:                                                                    ║
 ║  Adds a "Watch Later" button overlay to video thumbnails on the YouTube      ║
-║  subscriptions feed (/feed/subscriptions). This replicates the functionality ║
-║  that exists on channel pages but is mysteriously absent from the sub feed.  ║
+║  subscriptions feed (/feed/subscriptions) and channels. This replicates      ║
+║  the functionalitythat exists on channel pages but is mysteriously absent    ║
+║  from the sub feed.                                                          ║
 ║                                                                              ║
 ║  HOW IT WORKS:                                                               ║
 ║  1. Monitors for video elements appearing on the subscriptions feed          ║
@@ -337,7 +338,7 @@
     }
 
     function scanForVideos() {
-        if (window.location.pathname !== '/feed/subscriptions') return;
+        if (window.location.pathname !== '/feed/subscriptions' && !window.location.pathname.startsWith('/@')) return;
 
         document.querySelectorAll('ytd-rich-item-renderer').forEach(element => {
             processVideoElement(element);
@@ -350,7 +351,7 @@
 
     function setupObserver() {
         const observer = new MutationObserver((mutations) => {
-            if (window.location.pathname !== '/feed/subscriptions') return;
+            if (window.location.pathname !== '/feed/subscriptions' && !window.location.pathname.startsWith('/@')) return;
 
             let shouldScan = false;
             for (const mutation of mutations) {
